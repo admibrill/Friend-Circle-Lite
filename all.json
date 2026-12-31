@@ -1,10 +1,10 @@
 {
   "statistical_data": {
     "friends_num": 25,
-    "active_num": 20,
-    "error_num": 5,
-    "article_num": 227,
-    "last_updated_time": "2026-12-31 12:22:13"
+    "active_num": 19,
+    "error_num": 6,
+    "article_num": 212,
+    "last_updated_time": "2026-12-31 21:40:40"
   },
   "article_data": [
     {
@@ -351,13 +351,6 @@
       "avatar": "https://blog.liushen.fun/info/avatar.ico"
     },
     {
-      "title": "2507成都行",
-      "created": "2026-08-01 03:06",
-      "link": "https://blog.walterfang.site/posts/2507-chengdu/",
-      "author": "Walter_Fang",
-      "avatar": "https://blog.walterfang.site/assets/images/avatar.png"
-    },
-    {
       "title": "Linux下的手动双面打印工具：DupriMan",
       "created": "2026-07-23 05:30",
       "link": "https://www.ordchaos.com/posts/0250ea69/",
@@ -573,13 +566,6 @@
       "link": "https://ichika.cc/article/pjsk5th-live",
       "author": "ichika",
       "avatar": "https://cdn.ichika.cc/page/HeadIcon.jpg"
-    },
-    {
-      "title": "活成常人：我的2025",
-      "created": "2025-12-28 07:36",
-      "link": "https://blog.walterfang.site/posts/my-2025/",
-      "author": "Walter_Fang",
-      "avatar": "https://blog.walterfang.site/assets/images/avatar.png"
     },
     {
       "title": "部署一只麦麦QQ机器人",
@@ -904,60 +890,11 @@
       "avatar": "https://img.0v0.my/2024/12/05/67517bcf104da.png"
     },
     {
-      "title": "CSP 2024 游记 & 退役记",
-      "created": "2024-10-28 17:00",
-      "link": "https://blog.walterfang.site/posts/retired/",
-      "author": "Walter_Fang",
-      "avatar": "https://blog.walterfang.site/assets/images/avatar.png"
-    },
-    {
-      "title": "题解：P4526 【模板】自适应辛普森法 2",
-      "created": "2024-10-22 00:45",
-      "link": "https://blog.walterfang.site/posts/P4526/",
-      "author": "Walter_Fang",
-      "avatar": "https://blog.walterfang.site/assets/images/avatar.png"
-    },
-    {
       "title": "自己动手写二维物理引擎（一）",
       "created": "2024-10-20 21:33",
       "link": "https://blog.qyadbr.top/posts/hexo7",
       "author": "Admibrill",
       "avatar": "https://source-admibrill.pages.dev/file/f69c9c86b22cb90df18a1.png"
-    },
-    {
-      "title": "题解：P11214 【MX-J8-T2】黑洞",
-      "created": "2024-10-20 18:00",
-      "link": "https://blog.walterfang.site/posts/P11214/",
-      "author": "Walter_Fang",
-      "avatar": "https://blog.walterfang.site/assets/images/avatar.png"
-    },
-    {
-      "title": "题解：P11217 【MX-S4-T1】「yyOI R2」youyou 的垃圾桶",
-      "created": "2024-10-20 16:30",
-      "link": "https://blog.walterfang.site/posts/P11217/",
-      "author": "Walter_Fang",
-      "avatar": "https://blog.walterfang.site/assets/images/avatar.png"
-    },
-    {
-      "title": "转载作文『落雪』",
-      "created": "2024-10-19 23:30",
-      "link": "https://blog.walterfang.site/posts/snow/",
-      "author": "Walter_Fang",
-      "avatar": "https://blog.walterfang.site/assets/images/avatar.png"
-    },
-    {
-      "title": "P2880 做题笔记",
-      "created": "2024-10-16 18:30",
-      "link": "https://blog.walterfang.site/posts/P2880/",
-      "author": "Walter_Fang",
-      "avatar": "https://blog.walterfang.site/assets/images/avatar.png"
-    },
-    {
-      "title": "函数零点求解法中的布伦特法",
-      "created": "2024-10-15 04:05",
-      "link": "https://blog.walterfang.site/posts/brent/",
-      "author": "Walter_Fang",
-      "avatar": "https://blog.walterfang.site/assets/images/avatar.png"
     },
     {
       "title": "计算理论-上下文无关文法",
@@ -986,41 +923,6 @@
       "link": "https://www.qcqx.cn/article/55cefeb1.html",
       "author": "轻笑Chuckle",
       "avatar": "https://www.qcqx.cn/head.webp"
-    },
-    {
-      "title": "题解：P4986 逃离",
-      "created": "2024-10-11 17:15",
-      "link": "https://blog.walterfang.site/posts/P4986/",
-      "author": "Walter_Fang",
-      "avatar": "https://blog.walterfang.site/assets/images/avatar.png"
-    },
-    {
-      "title": "做题笔记",
-      "created": "2024-10-10 07:13",
-      "link": "https://blog.walterfang.site/posts/oi-notes/",
-      "author": "Walter_Fang",
-      "avatar": "https://blog.walterfang.site/assets/images/avatar.png"
-    },
-    {
-      "title": "题解：P10464 Task",
-      "created": "2024-10-09 22:00",
-      "link": "https://blog.walterfang.site/posts/P10464/",
-      "author": "Walter_Fang",
-      "avatar": "https://blog.walterfang.site/assets/images/avatar.png"
-    },
-    {
-      "title": "题解：AT_abc236_f [ABC236F] Spices",
-      "created": "2024-10-09 19:45",
-      "link": "https://blog.walterfang.site/posts/AT_abc236_f/",
-      "author": "Walter_Fang",
-      "avatar": "https://blog.walterfang.site/assets/images/avatar.png"
-    },
-    {
-      "title": "CSP 2024第一轮游记",
-      "created": "2024-10-08 06:53",
-      "link": "https://blog.walterfang.site/posts/csp1-2024/",
-      "author": "Walter_Fang",
-      "avatar": "https://blog.walterfang.site/assets/images/avatar.png"
     },
     {
       "title": "域名迁移到blog.qyadbr.top",
@@ -1175,13 +1077,6 @@
       "link": "https://www.ordchaos.com/posts/2abcab89/",
       "author": "序炁的博客",
       "avatar": "https://www.ordchaos.com/img/avatar.jpg"
-    },
-    {
-      "title": "PX Formula",
-      "created": "2024-08-31 00:00",
-      "link": "https://blog.walterfang.site/posts/px-formula/",
-      "author": "Walter_Fang",
-      "avatar": "https://blog.walterfang.site/assets/images/avatar.png"
     },
     {
       "title": "无服务器AI摘要后端——OrdChaosGPT",
